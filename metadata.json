@@ -1,0 +1,8 @@
+{
+  "name": "AstroGemini - Celestial Guidance",
+  "description": "A feature-rich astrology platform offering daily horoscopes, personalized Kundli analysis, palmistry, and real-time voice consultations powered by Gemini AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
